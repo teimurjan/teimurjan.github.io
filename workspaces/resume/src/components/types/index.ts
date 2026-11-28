@@ -27,8 +27,8 @@ export interface ResumeData {
     endDate?: string | null
     description: { html: string }
   }[]
-  publications: { id: string }[]
-  conferences: { id: string }[]
+  /** Inline markdown: `**bold**` and `[label](url)`. */
+  recognition?: string[]
 }
 
 export interface ResumeProps extends ResumeData, DocumentProps {}

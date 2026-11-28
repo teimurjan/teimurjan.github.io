@@ -82,4 +82,6 @@ export interface SiteData {
   publications: Publication[]
   conferences: Conference[]
   interviews: Interview[]
+  /** Inline markdown: `**bold**` and `[label](url)`. */
+  recognition: string[]
 }

@@ -11,8 +11,7 @@ const toResumeData = (site: SiteData): ResumeData => ({
     ...experience,
     description: { html: listHtml(experience.bullets) },
   })),
-  publications: site.publications,
-  conferences: site.conferences,
+  recognition: site.recognition,
 })
 
 const main = async () => {

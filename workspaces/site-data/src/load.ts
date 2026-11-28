@@ -11,6 +11,7 @@ const COLLECTIONS = [
   'publications',
   'conferences',
   'interviews',
+  'recognition',
 ] as const
 
 /** `LLM_WIKI_DIR`, or the `llm-wiki` checkout beside this repo when run from a workspace. */

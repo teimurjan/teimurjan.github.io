@@ -1,8 +1,8 @@
 import { Document, Page, Text, View } from '@react-pdf/renderer'
 import type { Style } from '@react-pdf/types'
 import { YEAR_DATE_FORMAT, dateSorter, prettyRange } from '@teimurjan/utils'
+import Bullets from '../bullets'
 import Header from '../header'
-import Recognition from '../recognition'
 import ResumeItem from '../resume-item'
 import Skills from '../skills'
 import sharedStyles from '../styles'
@@ -17,8 +17,7 @@ const HarvardResume = ({
   educations,
   skills,
   experiences,
-  publications,
-  conferences,
+  recognition = [],
   config = { location: false },
 }: HarvardResumeProps) => {
   return (
@@ -91,10 +90,12 @@ const HarvardResume = ({
             <Skills skills={skills} style={sharedStyles.itemMarginBottom} />
           </View>
 
-          <View style={styles.section}>
-            <Text style={styles.sectionTitle}>Recognition</Text>
-            <Recognition publications={publications} conferences={conferences} />
-          </View>
+          {recognition.length > 0 && (
+            <View style={styles.section}>
+              <Text style={styles.sectionTitle}>Recognition</Text>
+              <Bullets items={recognition} />
+            </View>
+          )}
         </View>
       </Page>
     </Document>

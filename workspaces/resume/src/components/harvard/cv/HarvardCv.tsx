@@ -1,24 +1,15 @@
 import { Document, Font, Page, Text, View } from '@react-pdf/renderer'
 import Html from 'react-pdf-html'
+import Bullets from '../bullets'
 import Header from '../header'
 import ResumeItem from '../resume-item'
 import sharedStyles from '../styles'
-import styles, { cvBulletStylesheet, cvHtmlStylesheet } from '../styles/layout'
+import styles, { cvHtmlStylesheet } from '../styles/layout'
 import { parseContacts } from './contacts'
-import { inlineHtml, listHtml, paragraphsHtml } from './markdown'
+import { inlineHtml, paragraphsHtml } from './markdown'
 import type { CvDocument, CvSection } from './types'
 
 Font.registerHyphenationCallback((word: string) => [word])
-
-const Bullets = ({ items }: { items: string[] }) => (
-  <View style={{ marginTop: 2 }}>
-    {items.map((item, index) => (
-      <View key={index} wrap={false}>
-        <Html stylesheet={cvBulletStylesheet}>{listHtml([item])}</Html>
-      </View>
-    ))}
-  </View>
-)
 
 const Section = ({ section, last }: { section: CvSection; last: boolean }) => (
   <View style={last ? undefined : styles.section}>

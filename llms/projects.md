@@ -2,28 +2,28 @@
 
 ## My Projects
 
-- [teimurjan/blazediff](https://github.com/teimurjan/blazediff) — ⭐ 358 · Rust
+- [teimurjan/blazediff](https://github.com/teimurjan/blazediff) — ⭐ 359 · Rust
    Blazing-fast image diffing for JS, Rust and Python
 
 ## Contributions
 
-- [ant-design/ant-design](https://github.com/ant-design/ant-design) — ⭐ 100,391 · TypeScript
+- [ant-design/ant-design](https://github.com/ant-design/ant-design) — ⭐ 100,409 · TypeScript
   An enterprise-class UI design language and React UI library
-- [storybookjs/storybook](https://github.com/storybookjs/storybook) — ⭐ 91,728 · TypeScript
+- [storybookjs/storybook](https://github.com/storybookjs/storybook) — ⭐ 91,754 · TypeScript
   Storybook is the industry standard workshop for building, documenting, and testing UI components in isolation
-- [meta/docusaurus](https://github.com/meta/docusaurus) — ⭐ 66,811 · TypeScript
+- [meta/docusaurus](https://github.com/meta/docusaurus) — ⭐ 66,820 · TypeScript
   Easy to maintain open source documentation websites.
 - [apexcharts/apexcharts.js](https://github.com/apexcharts/apexcharts.js) — ⭐ 15,188 · JavaScript
   📊 Interactive JavaScript Charts built on SVG
 - [segmentio/evergreen](https://github.com/segmentio/evergreen) — ⭐ 12,427 · JavaScript
   🌲 Evergreen React UI Framework by Segment
-- [vega/vega](https://github.com/vega/vega) — ⭐ 12,052 · JavaScript
+- [vega/vega](https://github.com/vega/vega) — ⭐ 12,055 · JavaScript
   A visualization grammar.
-- [ethereum-lists/chains](https://github.com/ethereum-lists/chains) — ⭐ 9,836 · Kotlin
+- [ethereum-lists/chains](https://github.com/ethereum-lists/chains) — ⭐ 9,835 · Kotlin
   provides metadata for chains
 - [wcandillon/react-native-skia](https://github.com/wcandillon/react-native-skia) — ⭐ 8,794 · TypeScript
   High-performance React Native Graphics using Skia
-- [ant-design/x](https://github.com/ant-design/x) — ⭐ 4,856 · TypeScript
+- [ant-design/x](https://github.com/ant-design/x) — ⭐ 4,858 · TypeScript
   Craft AI-driven interface effortlessly🤖
 - [flow-typed/flow-typed](https://github.com/flow-typed/flow-typed) — ⭐ 3,759 · JavaScript
   A central repository for Flow library definitions
@@ -33,15 +33,15 @@
   💥 A flexible rendering engine for visualization.
 - [coinbase/onchainkit](https://github.com/coinbase/onchainkit) — ⭐ 1,043 · TypeScript
   React components and TypeScript utilities to help you build top-tier onchain apps.
-- [antvis/GPT-Vis](https://github.com/antvis/GPT-Vis) — ⭐ 807 · TypeScript
+- [antvis/GPT-Vis](https://github.com/antvis/GPT-Vis) — ⭐ 809 · TypeScript
   🤖 GPT Vision, Visualization for AI Friendly! AntV's entry for AI.
 - [digitalocean/action-doctl](https://github.com/digitalocean/action-doctl) — ⭐ 521 · JavaScript
   GitHub Actions for DigitalOcean - doctl
-- [gophercises/quiz](https://github.com/gophercises/quiz) — ⭐ 475 · Go
+- [gophercises/quiz](https://github.com/gophercises/quiz) — ⭐ 476 · Go
   Ex 1 - Run timed quizzes via the command line
 - [saurabhnemade/react-twitter-embed](https://github.com/saurabhnemade/react-twitter-embed) — ⭐ 369 · TypeScript
   Simplest way to add twitter widgets to your react project.
-- [jakobhoeg/browser-ai](https://github.com/jakobhoeg/browser-ai) — ⭐ 208 · TypeScript
+- [jakobhoeg/browser-ai](https://github.com/jakobhoeg/browser-ai) — ⭐ 210 · TypeScript
   In-browser AI model providers for the Vercel AI SDK, built to make client-side AI integration simpler and more consistent across vendors.
 - [gophercises/urlshort](https://github.com/gophercises/urlshort) — ⭐ 141 · Go
   Ex 2 - Create an http.Handler that forwards paths to other URLs

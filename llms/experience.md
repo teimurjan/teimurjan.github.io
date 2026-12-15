@@ -5,13 +5,17 @@
 
 - Lead the localization initiative with a team of 6 across iOS, Android, web and website.
 - Built an LLM translation platform that took the product from 20 to 43 languages.
+- Run translation as a layered CI pipeline on a smaller, more efficient model.
+- Measured translation quality with GEPA, LLM-based evaluation and human reviewers.
 - Non-English search clicks tripled, and international revenue doubled in the same period.
+- Wrote the technical plan for localization used by about 28 engineers on four teams.
 - Built an ad factory with agent loops that now generates 70% of the company's ad creatives.
 
 ## Senior Frontend Engineer @ Roll (Form)
 *Sep 2022 - Jun 2025 · Remote*
 
 - Led a frontend team of 2 engineers and a designer, reporting to the CTO.
+- Wrote the design doc and roadmap, then led their implementation to product launches.
 - Launched 5 full-stack apps that reached 100k+ users, on an architecture I designed.
 - Led the monorepo migration for every team, cutting build times by 25%.
 - Built [tryrolljs](https://github.com/roll-network/tryrolljs), the open-source package ecosystem (158 merged pull requests).

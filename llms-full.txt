@@ -10,7 +10,7 @@ Source: https://teimurjan.dev/
 
 # About
 
-I design and deploy high-impact systems built on LLMs, local inference, and agent architectures, working close to real problems and shipping production solutions that move core metrics.
+Software engineer with 10+ years of experience. I design and deploy high-impact systems built on LLMs, local inference, and agent architectures, working close to real problems and shipping production solutions that move core metrics.
 
 **Location:** Bishkek, Kyrgyzstan
 **Email:** me@teimurjan.dev
@@ -32,13 +32,17 @@ Source: https://teimurjan.dev/experience
 
 - Lead the localization initiative with a team of 6 across iOS, Android, web and website.
 - Built an LLM translation platform that took the product from 20 to 43 languages.
+- Run translation as a layered CI pipeline on a smaller, more efficient model.
+- Measured translation quality with GEPA, LLM-based evaluation and human reviewers.
 - Non-English search clicks tripled, and international revenue doubled in the same period.
+- Wrote the technical plan for localization used by about 28 engineers on four teams.
 - Built an ad factory with agent loops that now generates 70% of the company's ad creatives.
 
 ## Senior Frontend Engineer @ Roll (Form)
 *Sep 2022 - Jun 2025 · Remote*
 
 - Led a frontend team of 2 engineers and a designer, reporting to the CTO.
+- Wrote the design doc and roadmap, then led their implementation to product launches.
 - Launched 5 full-stack apps that reached 100k+ users, on an architecture I designed.
 - Led the monorepo migration for every team, cutting build times by 25%.
 - Built [tryrolljs](https://github.com/roll-network/tryrolljs), the open-source package ecosystem (158 merged pull requests).
@@ -131,52 +135,52 @@ Source: https://teimurjan.dev/projects
 
 ## My Projects
 
-- [teimurjan/blazediff](https://github.com/teimurjan/blazediff) — ⭐ 359 · Rust
+- [teimurjan/blazediff](https://github.com/teimurjan/blazediff) — ⭐ 360 · Rust
    Blazing-fast image diffing for JS, Rust and Python
 
 ## Contributions
 
-- [ant-design/ant-design](https://github.com/ant-design/ant-design) — ⭐ 100,409 · TypeScript
+- [ant-design/ant-design](https://github.com/ant-design/ant-design) — ⭐ 100,596 · TypeScript
   An enterprise-class UI design language and React UI library
-- [storybookjs/storybook](https://github.com/storybookjs/storybook) — ⭐ 91,754 · TypeScript
+- [storybookjs/storybook](https://github.com/storybookjs/storybook) — ⭐ 91,947 · TypeScript
   Storybook is the industry standard workshop for building, documenting, and testing UI components in isolation
-- [meta/docusaurus](https://github.com/meta/docusaurus) — ⭐ 66,820 · TypeScript
+- [meta/docusaurus](https://github.com/meta/docusaurus) — ⭐ 66,916 · TypeScript
   Easy to maintain open source documentation websites.
-- [apexcharts/apexcharts.js](https://github.com/apexcharts/apexcharts.js) — ⭐ 15,188 · JavaScript
+- [apexcharts/apexcharts.js](https://github.com/apexcharts/apexcharts.js) — ⭐ 15,200 · JavaScript
   📊 Interactive JavaScript Charts built on SVG
 - [segmentio/evergreen](https://github.com/segmentio/evergreen) — ⭐ 12,427 · JavaScript
   🌲 Evergreen React UI Framework by Segment
-- [vega/vega](https://github.com/vega/vega) — ⭐ 12,055 · JavaScript
+- [vega/vega](https://github.com/vega/vega) — ⭐ 12,078 · JavaScript
   A visualization grammar.
-- [ethereum-lists/chains](https://github.com/ethereum-lists/chains) — ⭐ 9,835 · Kotlin
+- [ethereum-lists/chains](https://github.com/ethereum-lists/chains) — ⭐ 9,837 · Kotlin
   provides metadata for chains
-- [wcandillon/react-native-skia](https://github.com/wcandillon/react-native-skia) — ⭐ 8,794 · TypeScript
-  High-performance React Native Graphics using Skia
-- [ant-design/x](https://github.com/ant-design/x) — ⭐ 4,858 · TypeScript
+- [wcandillon/react-native-skia](https://github.com/wcandillon/react-native-skia) — ⭐ 8,812 · TypeScript
+   High performance 2D graphics. Powered by WebGPU.
+- [ant-design/x](https://github.com/ant-design/x) — ⭐ 4,879 · TypeScript
   Craft AI-driven interface effortlessly🤖
-- [flow-typed/flow-typed](https://github.com/flow-typed/flow-typed) — ⭐ 3,759 · JavaScript
+- [flow-typed/flow-typed](https://github.com/flow-typed/flow-typed) — ⭐ 3,753 · JavaScript
   A central repository for Flow library definitions
-- [wevm/viem](https://github.com/wevm/viem) — ⭐ 3,634 · TypeScript
+- [wevm/viem](https://github.com/wevm/viem) — ⭐ 3,641 · TypeScript
   TypeScript Interface for Ethereum
-- [antvis/G](https://github.com/antvis/G) — ⭐ 1,219 · TypeScript
+- [antvis/G](https://github.com/antvis/G) — ⭐ 1,215 · TypeScript
   💥 A flexible rendering engine for visualization.
 - [coinbase/onchainkit](https://github.com/coinbase/onchainkit) — ⭐ 1,043 · TypeScript
   React components and TypeScript utilities to help you build top-tier onchain apps.
-- [antvis/GPT-Vis](https://github.com/antvis/GPT-Vis) — ⭐ 809 · TypeScript
+- [antvis/GPT-Vis](https://github.com/antvis/GPT-Vis) — ⭐ 817 · TypeScript
   🤖 GPT Vision, Visualization for AI Friendly! AntV's entry for AI.
-- [digitalocean/action-doctl](https://github.com/digitalocean/action-doctl) — ⭐ 521 · JavaScript
+- [digitalocean/action-doctl](https://github.com/digitalocean/action-doctl) — ⭐ 520 · JavaScript
   GitHub Actions for DigitalOcean - doctl
-- [gophercises/quiz](https://github.com/gophercises/quiz) — ⭐ 476 · Go
+- [gophercises/quiz](https://github.com/gophercises/quiz) — ⭐ 477 · Go
   Ex 1 - Run timed quizzes via the command line
 - [saurabhnemade/react-twitter-embed](https://github.com/saurabhnemade/react-twitter-embed) — ⭐ 369 · TypeScript
   Simplest way to add twitter widgets to your react project.
 - [jakobhoeg/browser-ai](https://github.com/jakobhoeg/browser-ai) — ⭐ 210 · TypeScript
   In-browser AI model providers for the Vercel AI SDK, built to make client-side AI integration simpler and more consistent across vendors.
-- [gophercises/urlshort](https://github.com/gophercises/urlshort) — ⭐ 141 · Go
+- [gophercises/urlshort](https://github.com/gophercises/urlshort) — ⭐ 142 · Go
   Ex 2 - Create an http.Handler that forwards paths to other URLs
 - [toptal/picasso](https://github.com/toptal/picasso) — ⭐ 139 · TypeScript
   Toptal UI components library
-- [avatune/avatune](https://github.com/avatune/avatune) — ⭐ 132 · TypeScript
+- [avatune/avatune](https://github.com/avatune/avatune) — ⭐ 134 · TypeScript
   Tuning visual identity, emotional tone. Feels friendly & composable.
 
 ---

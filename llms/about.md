@@ -1,6 +1,6 @@
 # About
 
-I design and deploy high-impact systems built on LLMs, local inference, and agent architectures, working close to real problems and shipping production solutions that move core metrics.
+Software engineer with 10+ years of experience. I design and deploy high-impact systems built on LLMs, local inference, and agent architectures, working close to real problems and shipping production solutions that move core metrics.
 
 **Location:** Bishkek, Kyrgyzstan
 **Email:** me@teimurjan.dev

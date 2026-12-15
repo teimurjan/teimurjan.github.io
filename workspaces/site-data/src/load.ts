@@ -6,6 +6,7 @@ import type { SiteData } from './types'
 const COLLECTIONS = [
   'educations',
   'experiences',
+  'openSource',
   'skills',
   'products',
   'publications',

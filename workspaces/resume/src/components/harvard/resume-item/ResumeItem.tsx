@@ -8,15 +8,23 @@ const styles = StyleSheet.create({
   resumeItem: {
     marginBottom: 4,
   },
-  subtitleContainer: {
+  headingRow: {
     flexDirection: 'row',
     justifyContent: 'space-between',
     alignItems: 'flex-start',
   },
+  heading: {
+    flexDirection: 'row',
+    flexShrink: 1,
+  },
   title: {
     fontFamily: 'Helvetica-Bold',
     fontSize: 10,
-    flexShrink: 1,
+  },
+  separator: {
+    color: theme.colors.dark2,
+    fontSize: 10,
+    marginHorizontal: 4,
   },
   dates: {
     color: theme.colors.dark2,
@@ -28,7 +36,6 @@ const styles = StyleSheet.create({
     color: theme.colors.dark2,
     fontFamily: 'Helvetica-Bold',
     fontSize: 10,
-    marginTop: 2,
     textTransform: 'capitalize',
   },
   note: {
@@ -64,15 +71,17 @@ const ResumeItem = ({
 }: Props) => {
   return (
     <View style={{ ...styles.resumeItem, ...style }}>
-      <Text style={styles.title}>{title}</Text>
-
-      <View style={styles.subtitleContainer}>
-        {typeof subtitle === 'string' && <Text style={styles.subtitle}>{subtitle}</Text>}
-        {typeof subtitle === 'object' && !!subtitle && (
-          <Link src={subtitle.toString()} style={styles.subtitle}>
-            {subtitle.hostname.replace('www.', '').split('.')[0]}
-          </Link>
-        )}
+      <View style={styles.headingRow}>
+        <View style={styles.heading}>
+          <Text style={styles.title}>{title}</Text>
+          {subtitle && <Text style={styles.separator}>·</Text>}
+          {typeof subtitle === 'string' && <Text style={styles.subtitle}>{subtitle}</Text>}
+          {typeof subtitle === 'object' && !!subtitle && (
+            <Link src={subtitle.toString()} style={styles.subtitle}>
+              {subtitle.hostname.replace('www.', '').split('.')[0]}
+            </Link>
+          )}
+        </View>
 
         {dates && <Text style={styles.dates}>{dates}</Text>}
       </View>

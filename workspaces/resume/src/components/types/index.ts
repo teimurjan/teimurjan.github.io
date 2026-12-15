@@ -27,6 +27,15 @@ export interface ResumeData {
     endDate?: string | null
     description: { html: string }
   }[]
+  openSource?: {
+    id: string
+    title: string | null
+    subtitle: string | null
+    startDate: string | null
+    endDate: string | null
+    /** Inline markdown: `**bold**` and `[label](url)`. */
+    bullets: string[]
+  }[]
   /** Inline markdown: `**bold**` and `[label](url)`. */
   recognition?: string[]
 }

@@ -47,6 +47,9 @@ export const htmlStylesheet = {
   p: {
     margin: 0,
   },
+  a: {
+    color: theme.colors.dark3,
+  },
 }
 
 /** CV lines also carry links and stacked plain lines. */
@@ -56,9 +59,6 @@ export const cvHtmlStylesheet = {
     margin: 0,
     marginBottom: 2,
     fontSize: 10,
-  },
-  a: {
-    color: theme.colors.dark3,
   },
   b: {
     fontFamily: 'Helvetica-Bold',

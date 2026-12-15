@@ -31,6 +31,18 @@ export interface Experience {
   bullets: string[]
 }
 
+/** A heading-less record lists bullets under the projects before it. */
+export interface OpenSourceProject {
+  id: string
+  title: string | null
+  subtitle: string | null
+  link: string | null
+  startDate: string | null
+  endDate: string | null
+  /** Inline markdown: `**bold**` and `[label](url)`. */
+  bullets: string[]
+}
+
 export interface Skill {
   id: string
   title: string
@@ -77,6 +89,7 @@ export interface SiteData {
   bio: Bio
   educations: Education[]
   experiences: Experience[]
+  openSource: OpenSourceProject[]
   skills: Skill[]
   products: Product[]
   publications: Publication[]

@@ -11,6 +11,7 @@ const toResumeData = (site: SiteData): ResumeData => ({
     ...experience,
     description: { html: listHtml(experience.bullets) },
   })),
+  openSource: site.openSource,
   recognition: site.recognition,
 })
 

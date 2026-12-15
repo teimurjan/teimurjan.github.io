@@ -6,6 +6,7 @@ export type {
   Education,
   Experience,
   Interview,
+  OpenSourceProject,
   Product,
   Publication,
   SiteData,

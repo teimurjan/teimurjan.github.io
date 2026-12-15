@@ -17,6 +17,7 @@ const HarvardResume = ({
   educations,
   skills,
   experiences,
+  openSource = [],
   recognition = [],
   config = { location: false },
 }: HarvardResumeProps) => {
@@ -54,13 +55,43 @@ const HarvardResume = ({
                   subtitle={experience.company}
                   description={experience.description.html}
                   style={getItemMarginStyle(
-                    sharedStyles.itemMarginBottomSmall,
+                    sharedStyles.roleMarginBottom,
                     index,
                     experiences.length
                   )}
                 />
               ))}
           </View>
+
+          {openSource.length > 0 && (
+            <View style={styles.section}>
+              <Text style={styles.sectionTitle}>Open Source</Text>
+              {openSource.map((project, index) => (
+                <View
+                  key={project.id}
+                  style={openSource[index + 1]?.title ? sharedStyles.itemMarginBottom : undefined}
+                >
+                  {project.title && (
+                    <ResumeItem
+                      title={project.title}
+                      subtitle={project.subtitle ?? undefined}
+                      dates={
+                        project.startDate
+                          ? prettyRange(
+                              project.startDate,
+                              project.endDate ?? undefined,
+                              YEAR_DATE_FORMAT
+                            )
+                          : undefined
+                      }
+                      style={{ marginBottom: 0 }}
+                    />
+                  )}
+                  <Bullets items={project.bullets} />
+                </View>
+              ))}
+            </View>
+          )}
 
           <View style={styles.section}>
             <Text style={styles.sectionTitle}>Education</Text>
@@ -91,7 +122,7 @@ const HarvardResume = ({
           </View>
 
           {recognition.length > 0 && (
-            <View style={styles.section}>
+            <View>
               <Text style={styles.sectionTitle}>Recognition</Text>
               <Bullets items={recognition} />
             </View>

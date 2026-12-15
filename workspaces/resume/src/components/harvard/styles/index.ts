@@ -7,6 +7,9 @@ const styles = StyleSheet.create({
   itemMarginBottom: {
     marginBottom: 6,
   },
+  roleMarginBottom: {
+    marginBottom: 4,
+  },
 })
 
 export default styles

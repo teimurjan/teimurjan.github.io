@@ -2,50 +2,50 @@
 
 ## My Projects
 
-- [teimurjan/blazediff](https://github.com/teimurjan/blazediff) — ⭐ 360 · Rust
+- [teimurjan/blazediff](https://github.com/teimurjan/blazediff) — ⭐ 361 · Rust
    Blazing-fast image diffing for JS, Rust and Python
 
 ## Contributions
 
-- [ant-design/ant-design](https://github.com/ant-design/ant-design) — ⭐ 100,596 · TypeScript
+- [ant-design/ant-design](https://github.com/ant-design/ant-design) — ⭐ 100,826 · TypeScript
   An enterprise-class UI design language and React UI library
-- [storybookjs/storybook](https://github.com/storybookjs/storybook) — ⭐ 91,947 · TypeScript
+- [storybookjs/storybook](https://github.com/storybookjs/storybook) — ⭐ 92,120 · TypeScript
   Storybook is the industry standard workshop for building, documenting, and testing UI components in isolation
-- [meta/docusaurus](https://github.com/meta/docusaurus) — ⭐ 66,916 · TypeScript
+- [meta/docusaurus](https://github.com/meta/docusaurus) — ⭐ 67,022 · TypeScript
   Easy to maintain open source documentation websites.
-- [apexcharts/apexcharts.js](https://github.com/apexcharts/apexcharts.js) — ⭐ 15,200 · JavaScript
+- [apexcharts/apexcharts.js](https://github.com/apexcharts/apexcharts.js) — ⭐ 15,214 · JavaScript
   📊 Interactive JavaScript Charts built on SVG
-- [segmentio/evergreen](https://github.com/segmentio/evergreen) — ⭐ 12,427 · JavaScript
+- [segmentio/evergreen](https://github.com/segmentio/evergreen) — ⭐ 12,428 · JavaScript
   🌲 Evergreen React UI Framework by Segment
-- [vega/vega](https://github.com/vega/vega) — ⭐ 12,078 · JavaScript
+- [vega/vega](https://github.com/vega/vega) — ⭐ 12,085 · JavaScript
   A visualization grammar.
-- [ethereum-lists/chains](https://github.com/ethereum-lists/chains) — ⭐ 9,837 · Kotlin
+- [ethereum-lists/chains](https://github.com/ethereum-lists/chains) — ⭐ 9,835 · Kotlin
   provides metadata for chains
-- [wcandillon/react-native-skia](https://github.com/wcandillon/react-native-skia) — ⭐ 8,812 · TypeScript
+- [wcandillon/react-native-skia](https://github.com/wcandillon/react-native-skia) — ⭐ 8,828 · TypeScript
    High performance 2D graphics. Powered by WebGPU.
-- [ant-design/x](https://github.com/ant-design/x) — ⭐ 4,879 · TypeScript
+- [ant-design/x](https://github.com/ant-design/x) — ⭐ 4,890 · TypeScript
   Craft AI-driven interface effortlessly🤖
 - [flow-typed/flow-typed](https://github.com/flow-typed/flow-typed) — ⭐ 3,753 · JavaScript
   A central repository for Flow library definitions
-- [wevm/viem](https://github.com/wevm/viem) — ⭐ 3,641 · TypeScript
+- [wevm/viem](https://github.com/wevm/viem) — ⭐ 3,649 · TypeScript
   TypeScript Interface for Ethereum
-- [antvis/G](https://github.com/antvis/G) — ⭐ 1,215 · TypeScript
+- [antvis/G](https://github.com/antvis/G) — ⭐ 1,216 · TypeScript
   💥 A flexible rendering engine for visualization.
-- [coinbase/onchainkit](https://github.com/coinbase/onchainkit) — ⭐ 1,043 · TypeScript
+- [coinbase/onchainkit](https://github.com/coinbase/onchainkit) — ⭐ 1,042 · TypeScript
   React components and TypeScript utilities to help you build top-tier onchain apps.
-- [antvis/GPT-Vis](https://github.com/antvis/GPT-Vis) — ⭐ 817 · TypeScript
+- [antvis/GPT-Vis](https://github.com/antvis/GPT-Vis) — ⭐ 823 · TypeScript
   🤖 GPT Vision, Visualization for AI Friendly! AntV's entry for AI.
-- [digitalocean/action-doctl](https://github.com/digitalocean/action-doctl) — ⭐ 520 · JavaScript
+- [digitalocean/action-doctl](https://github.com/digitalocean/action-doctl) — ⭐ 519 · JavaScript
   GitHub Actions for DigitalOcean - doctl
 - [gophercises/quiz](https://github.com/gophercises/quiz) — ⭐ 477 · Go
   Ex 1 - Run timed quizzes via the command line
-- [saurabhnemade/react-twitter-embed](https://github.com/saurabhnemade/react-twitter-embed) — ⭐ 369 · TypeScript
+- [saurabhnemade/react-twitter-embed](https://github.com/saurabhnemade/react-twitter-embed) — ⭐ 367 · TypeScript
   Simplest way to add twitter widgets to your react project.
-- [jakobhoeg/browser-ai](https://github.com/jakobhoeg/browser-ai) — ⭐ 210 · TypeScript
+- [jakobhoeg/browser-ai](https://github.com/jakobhoeg/browser-ai) — ⭐ 212 · TypeScript
   In-browser AI model providers for the Vercel AI SDK, built to make client-side AI integration simpler and more consistent across vendors.
 - [gophercises/urlshort](https://github.com/gophercises/urlshort) — ⭐ 142 · Go
   Ex 2 - Create an http.Handler that forwards paths to other URLs
-- [toptal/picasso](https://github.com/toptal/picasso) — ⭐ 139 · TypeScript
+- [toptal/picasso](https://github.com/toptal/picasso) — ⭐ 140 · TypeScript
   Toptal UI components library
-- [avatune/avatune](https://github.com/avatune/avatune) — ⭐ 134 · TypeScript
+- [avatune/avatune](https://github.com/avatune/avatune) — ⭐ 136 · TypeScript
   Tuning visual identity, emotional tone. Feels friendly & composable.
